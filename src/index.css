@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,100..1000;1,100..1000&display=swap");
+
+@import "tailwindcss";
+
+/* Set font-family in your CSS */
+body {
+  font-family: "DM Sans", sans-serif;
+}
+
+@theme {
+  /* Light mode colors */
+  --color-neutral-900-light: #12131a;
+  --color-neutral-800-light: #21222c;
+  --color-neutral-700-light: #2a2b37;
+  --color-neutral-600-light: #404254;
+
+  /* Dark mode colors */
+  --color-neutral-200-dark: #e4e4ef;
+  --color-neutral-100-dark: #f2f2f7;
+  --color-neutral-0-dark: #ffffff;
+
+  /* Purple colors */
+  --color-blue-400: #d3a0fa;
+  --color-blue-500: #c27cf8;
+
+  /* Yellow colors */
+  --color-yellow: #ff9f00;
+
+  /* Orange colors */
+  --color-orange-500: #fe8159;
+  --color-orange-800: #da3701;
+}
